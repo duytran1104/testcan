@@ -1,0 +1,8 @@
+../Core/Src/mcp2515.c:7:6:MCP2515_CS_Low	1
+../Core/Src/mcp2515.c:12:6:MCP2515_CS_High	1
+../Core/Src/mcp2515.c:17:6:SPI_Tx	1
+../Core/Src/mcp2515.c:22:6:MCP2515_Reset	1
+../Core/Src/mcp2515.c:30:6:MCP2515_WriteRegister	1
+../Core/Src/mcp2515.c:39:9:MCP2515_SetBitrate	1
+../Core/Src/mcp2515.c:47:9:MCP2515_SetNormalMode	1
+../Core/Src/mcp2515.c:53:9:MCP2515_SendMessage	2
